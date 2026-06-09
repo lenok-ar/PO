@@ -1,0 +1,5 @@
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\OcenkaPO\OcenkaPO.exe
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\OcenkaPO\OcenkaPO.dll
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\OcenkaPO\OcenkaPO.deps.json
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\OcenkaPO\OcenkaPO.runtimeconfig.json
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\OcenkaPO\OcenkaPO.pdb

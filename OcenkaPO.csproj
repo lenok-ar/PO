@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>OcenkaPO</RootNamespace>
+    <AssemblyName>OcenkaPO</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="OcenkaPO.Tests\**\*.cs" />
+    <None Remove="OcenkaPO.Tests\**\*" />
+    <Compile Remove="COCOMOCalculator.Tests\**\*.cs" />
+    <None Remove="COCOMOCalculator.Tests\**\*" />
+  </ItemGroup>
+</Project>

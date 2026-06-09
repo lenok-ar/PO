@@ -1,0 +1,14 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.exe
+*.dll
+*.deps.json
+*.runtimeconfig.json
+*.genruntimeconfig.cache
+*.MarkupCompile.cache

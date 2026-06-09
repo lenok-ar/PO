@@ -1,0 +1,14 @@
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\bin\Debug\net9.0\COCOMOCalculator.Tests.exe
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\bin\Debug\net9.0\COCOMOCalculator.Tests.deps.json
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\bin\Debug\net9.0\COCOMOCalculator.Tests.runtimeconfig.json
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\bin\Debug\net9.0\COCOMOCalculator.Tests.dll
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\bin\Debug\net9.0\COCOMOCalculator.Tests.pdb
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\obj\Debug\net9.0\COCOMOCalculator.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\obj\Debug\net9.0\COCOMOCalculator.Tests.AssemblyInfoInputs.cache
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\obj\Debug\net9.0\COCOMOCalculator.Tests.AssemblyInfo.cs
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\obj\Debug\net9.0\COCOMOCalculator.Tests.csproj.CoreCompileInputs.cache
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\obj\Debug\net9.0\COCOMOCalculator.Tests.dll
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\obj\Debug\net9.0\refint\COCOMOCalculator.Tests.dll
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\obj\Debug\net9.0\COCOMOCalculator.Tests.pdb
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\obj\Debug\net9.0\COCOMOCalculator.Tests.genruntimeconfig.cache
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\COCOMOCalculator.Tests\obj\Debug\net9.0\ref\COCOMOCalculator.Tests.dll

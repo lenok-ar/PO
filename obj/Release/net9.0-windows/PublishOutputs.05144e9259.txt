@@ -1,0 +1,5 @@
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\publish\COCOMOCalculator.exe
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\publish\COCOMOCalculator.dll
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\publish\COCOMOCalculator.deps.json
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\publish\COCOMOCalculator.runtimeconfig.json
+C:\Users\Tzinch\Documents\Codex\2026-06-09\files-mentioned-by-the-user-ocenka\outputs\COCOMOCalculator\publish\COCOMOCalculator.pdb
